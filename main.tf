@@ -3,7 +3,7 @@ provider "aws" {
 }
 
 resource "aws_instance" "my_server" {
-  count   =  2
+  count   =  1
   ami     = "ami-00e801948462f718a"
   instance_type = "t3.micro"
   tags = {
